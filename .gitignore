@@ -1,0 +1,46 @@
+# Virtual Environment
+venv/
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# PostgreSQL temporary files
+*.sql~
+
+# Power BI cache files
+*.pbix.tmp
+
+# Ignore generated output files if any
+output/
+temp/
+
+# Environment variables
+.env
+
+# Pytest
+.pytest_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
